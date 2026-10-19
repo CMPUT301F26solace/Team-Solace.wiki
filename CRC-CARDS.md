@@ -19,7 +19,6 @@
 
 # CampsiteOwner
 
-### CampsiteOwner
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -31,7 +30,6 @@
 
 # Administrator
 
-### Administrator
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -42,7 +40,6 @@
 
 # Campsite
 
-### Campsite
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -54,7 +51,6 @@
 
 # Lottery
 
-### Lottery
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -64,7 +60,6 @@
 
 # Reservation
 
-### Reservation
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -75,7 +70,6 @@
 
 # Notification
 
-### Notification
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -87,7 +81,6 @@
 
 # Image
 
-### Image
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
@@ -97,7 +90,6 @@
 
 # QRCode
 
-### QRCode
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
